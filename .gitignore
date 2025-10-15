@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+nfl_env/
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Data (too large for git)
+/kaggle/
+data/
+*.csv
+*.parquet
+
+# Model outputs
+outputs/
+model_checkpoints_*/
+*.pth
+*.pkl
+
+# Visualizations
+*.png
+*.jpg
+*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Keep these
+!requirements.txt
+!SETUP.md
+!README.md
+!*.ipynb
